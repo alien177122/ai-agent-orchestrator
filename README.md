@@ -7,14 +7,15 @@ Multi-agent orchestration: roles, tools, memory, streaming, and coordination.
 - Agent definitions with roles and tools
 - Shared memory / context
 - Streaming responses
-- Tool calling (function calling)
+- Tool calling (OpenAI function calling)
 - Parallel agent execution
+- Orchestrator (sequential / parallel / pipeline)
 
 ## Quick start
 
 ```bash
 npm install
-npm run dev
+OPENAI_API_KEY=sk-... npm run dev
 ```
 
 ## License
